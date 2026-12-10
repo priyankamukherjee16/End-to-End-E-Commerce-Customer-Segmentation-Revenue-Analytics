@@ -1,5 +1,6 @@
 End-to-End E-Commerce Customer Segmentation & Revenue Analytics
- Python • PostgreSQL • Power BI
+ (Python • PostgreSQL • Power BI)
+
 This project presents an end-to-end analytics pipeline and executive reporting solution built with Python, PostgreSQL, and Power BI on a 3,900-row, 18-column e-commerce dataset. The workflow spans data quality auditing, statistical imputation, feature engineering, relational SQL querying across 12 business questions, and interactive business intelligence visualization to uncover patterns in customer segmentation, promotional usage, and revenue performance.
 Project Overview & Architecture
 The analytical pipeline follows a three-stage architecture designed to maintain a single source of truth from raw transactional data to executive reporting:
